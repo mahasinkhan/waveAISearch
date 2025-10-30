@@ -13,10 +13,32 @@ export const auth = betterAuth({
   database: prismaAdapter(prisma, {
     provider: "postgresql",
   }),
+  
+  // CRITICAL: Add trusted origins for CORS
+  trustedOrigins: [
+    "http://localhost:3000",
+    "https://waveaisearch-ai.vercel.app",
+    // Support Vercel preview deployments
+    ...(process.env.VERCEL_URL 
+      ? [`https://${process.env.VERCEL_URL}`] 
+      : []
+    ),
+  ],
+  
   emailAndPassword: {
     enabled: true,
     minPasswordLength: 4,
   },
+  
+  // Advanced options for better cookie handling
+  advanced: {
+    cookiePrefix: "wave-ai",
+    useSecureCookies: process.env.NODE_ENV === "production",
+    crossSubDomainCookies: {
+      enabled: true,
+    },
+  },
+  
   plugins: [
     openAPI(),
     bearer(),
