@@ -228,7 +228,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "C:\\Users\\jyoti\\Downloads\\Wave-Secondbrain-AI-Agent-Saas-main\\Wave-Secondbrain-AI-Agent-Saas-main\\generated\\prisma",
+      "value": "C:\\Users\\jyoti\\Downloads\\wave-ai\\Wave-Secondbrain-AI-Agent-Saas-main\\generated\\prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -242,7 +242,7 @@ const config = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "C:\\Users\\jyoti\\Downloads\\Wave-Secondbrain-AI-Agent-Saas-main\\Wave-Secondbrain-AI-Agent-Saas-main\\prisma\\schema.prisma",
+    "sourceFilePath": "C:\\Users\\jyoti\\Downloads\\wave-ai\\Wave-Secondbrain-AI-Agent-Saas-main\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
